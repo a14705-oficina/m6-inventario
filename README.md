@@ -52,9 +52,10 @@ Nesta secção descrevo de forma clara como utilizei Inteligência Artificial no
 
 ### 🔹 Como utilizei a IA
 
-Utilizei a Inteligência Artificial como ferramenta de apoio ao desenvolvimento do trabalho, nomeadamente para me ajudar a desenvolver e estruturar as minhas ideias sobre como seria a aplicação web. A IA foi utilizada para:
+Utilizei a Inteligência Artificial como ferramenta de apoio ao desenvolvimento do trabalho, nomeadamente para me ajudar a desenvolver e estruturar as minhas ideias, em base de código, sobre como seria a aplicação web. 
+A IA foi utilizada para:
  - Apoiar a definição das funcionalidades e da estrutura geral da aplicação;
- - Ajudar a clarificar ideias e transformar conceitos iniciais em soluções mais concretas;
+ - Ajustar a clareza das ideias e transformar conceitos iniciais em soluções mais concretas;
  - Sugerir melhorias a nível visual e organizacional.
 ---
 
