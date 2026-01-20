@@ -60,11 +60,12 @@ A IA foi utilizada para:
 ---
 
 ## ✍️ Trabalho Desenvolvido Manualmente
-Descrição das partes do projeto que foram desenvolvidas diretamente pelo aluno, por exemplo:
-- Adaptação e personalização do código;
-- Implementação final das funcionalidades;
-- Decisões de organização do projeto;
-- Alterações feitas às sugestões da IA.
+
+O desenvolvimento do projeto foi realizado por mim, com recurso pontual à Inteligência Artificial como ferramenta de apoio. Em particular:
+Algumas partes do código foram desenvolvidas com o auxílio da IA, sobretudo em funcionalidades que ainda não dominava bem;
+Todo o código sugerido pela IA foi analisado, compreendido e adaptado às necessidades da aplicação;
+A implementação final, integração das funcionalidades e correção de erros foram realizadas manualmente;
+As decisões relativas à organização do projeto e às alterações feitas às sugestões da IA foram da minha responsabilidade.
 
 ---
 
