@@ -70,10 +70,6 @@ O desenvolvimento do projeto foi realizado por mim, com recurso pontual à Intel
   
 ---
 
-## 📚 Explicação do código
-ssdsdsd
----
-
 ## 🚧 Dificuldades Encontradas
 Descrição das principais dificuldades técnicas ou conceptuais encontradas durante o desenvolvimento do projeto.
 
