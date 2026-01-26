@@ -15,15 +15,15 @@ A aplicação permite consultar informações técnicas dos computadores e o sof
 ---
 
 ## 🧱 Estrutura Geral do Projeto
-Descrição sucinta da estrutura do projeto, por exemplo:
-- Organização das pastas;
-- Ficheiros principais (index.php, ligação à base de dados, páginas de detalhe, etc.);
-- Estrutura geral da base de dados.
-
+Neste projeto foi criado as seguintes páginas:
+ - index.php
+   ↳ (Esta página é uma pequena dashboard fácil e simples de usar,)
+ - detalhe.php (
+ - config.php (Esta configuração serve apenas para conectar as páginas acima à base de dados que foi criada.)
 ---
 
 ## ⚙️ Funcionalidades Desenvolvidas
-Lista das funcionalidades que foram efetivamente implementadas no projeto:
+Lista das funcionalidades que foram implementadas no projeto:
 
 - [X] Ligação à base de dados com PHP (PDO)
 - [X] Listagem de computadores por sala
