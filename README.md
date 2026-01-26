@@ -17,9 +17,11 @@ A aplicação permite consultar informações técnicas dos computadores e o sof
 ## 🧱 Estrutura Geral do Projeto
 Neste projeto foi criado as seguintes páginas:
  - index.php
-   ↳ (Esta página é uma pequena dashboard fácil e simples de usar,)
- - detalhe.php (
- - config.php (Esta configuração serve apenas para conectar as páginas acima à base de dados que foi criada.)
+    - Esta página é uma pequena dashboard fácil e simples de usar
+ - detalhe.php
+    - 
+ - config.php 
+    - Esta configuração serve apenas para conectar as páginas acima à base de dados que foi criada.
 ---
 
 ## ⚙️ Funcionalidades Desenvolvidas
