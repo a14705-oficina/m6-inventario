@@ -84,5 +84,5 @@ Reflexão sobre o que foi aprendido com este trabalho, por exemplo:
 
 ---
 
-## 🔗 Aplicação Web
+## 🔗 URL Aplicação Web
 ➤ https://a14705-oficina.infinityfree.me/m6-inventario/
