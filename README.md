@@ -17,9 +17,9 @@ A aplicação permite consultar informações técnicas dos computadores e o sof
 ## 🧱 Estrutura Geral do Projeto
 Neste projeto foi criado as seguintes páginas:
  - index.php
-    - Esta página é uma pequena dashboard fácil e simples de usar
+    - Esta página é uma dashboard simples e fácil de usar. Dispõe ao utilizador uma lista de salas onde cada uma contém computadores.
  - detalhe.php
-    - 
+    - Esta página mostra toda a informação sobre o computador escohido, como o processador, armazenamento, memória RAM, localização, softwares instalados, id do computador.
  - config.php 
     - Esta configuração serve apenas para conectar as páginas acima à base de dados que foi criada.
 ---
