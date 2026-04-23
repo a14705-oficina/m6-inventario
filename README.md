@@ -94,4 +94,4 @@ Integração entre PHP e SQL: Aprendi a ligar uma aplicação web a uma base de 
 ---
 
 ## 🔗 URL Aplicação Web
-➤ https://a14705-oficina.infinityfree.me/m5-inventario/
+➤ https://a14705-oficina.infinityfree.me/m6-inventario/
