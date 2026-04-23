@@ -73,16 +73,23 @@ O desenvolvimento do projeto foi realizado por mim, com recurso pontual à Intel
 ---
 
 ## 🚧 Dificuldades Encontradas
-Descrição das principais dificuldades técnicas ou conceptuais encontradas durante o desenvolvimento do projeto.
+Durante o desenvolvimento deste projeto foram encontradas algumas dificuldades, principalmente ao nível técnico e de organização:
+ - Construção de queries SQL: Algumas consultas, especialmente relacionadas com a pesquisa por software e a relação entre tabelas, foram mais complexas de desenvolver.
+ - Implementação da funcionalidade de pesquisa: Garantir que a pesquisa funcionasse corretamente e houve vários testes e ajustes.
+ - Organização do código: No início foi difícil manter o código organizado entre diferentes ficheiros (index, detalhe, config).
+ - Debugging (correção de erros): Identificar erros no código PHP e SQL, como variáveis mal definidas ou queries incorretas, foi um processo desafiante.
+ - Interface gráfico: Melhorar o aspeto visual e tornar a aplicação mais intuitiva também exigiu alguma experimentação com CSS.
 
 ---
 
 ## 📚 Aprendizagens Realizadas
-Reflexão sobre o que foi aprendido com este trabalho, por exemplo:
-- Ligação entre PHP e base de dados;
-- Organização de um projeto web;
-- Utilização consciente da Inteligência Artificial;
-- Importância da documentação do código.
+Integração entre PHP e SQL: Aprendi a ligar uma aplicação web a uma base de dados e a manipular dados de forma dinâmica.
+ - Utilização de PDO: Percebi a importância de usar PDO para maior segurança e organização no acesso à base de dados.
+ - Estruturação de projetos web: Desenvolvi competências na organização de ficheiros e separação de responsabilidades (configuração, lógica e apresentação).
+ - Criação de funcionalidades úteis: Aprendi a implementar pesquisas e páginas de detalhe, melhorando a experiência do utilizador.
+ - Resolução de problemas: Melhorei a minha capacidade de identificar e corrigir erros no código.
+ - Uso responsável da IA: Compreendi como utilizar a Inteligência Artificial como ferramenta de apoio.
+ - Melhoria do interface: Ganhei noções básicas de design e usabilidade, tornando a aplicação mais clara e funcional.
 
 ---
 
